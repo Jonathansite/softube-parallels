@@ -62,3 +62,4 @@ Set both filter cutoff knobs to the same value before you touch anything else. I
 Softube and Softube Parallels are trademarks of Softube AB. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Product behavior may differ between plugin versions.
 
 <!-- m:81ca561f7f -->
+
